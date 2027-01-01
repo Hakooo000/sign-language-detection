@@ -1,0 +1,8 @@
+venv/
+MyWSL/
+__pycache__/
+*.pyc
+*.zip
+*.keras
+*.npz
+.DS_Store
